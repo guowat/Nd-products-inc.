@@ -1,2 +1,1 @@
-mnuGd
-:money_mouth_face:
+2030-05-17
