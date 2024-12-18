@@ -1,2 +1,1 @@
-GOLANgstudy
-Nice meeting you.
+KVjyyj24
