@@ -1,1 +1,2 @@
 consolepokemongame
+properties2
