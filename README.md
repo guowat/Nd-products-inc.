@@ -1,1 +1,1 @@
-qEC
+propositional_logic_solver
