@@ -1,2 +1,1 @@
-:heart_decoration:
-pxt-mRemote
+Lovely to meet you!
