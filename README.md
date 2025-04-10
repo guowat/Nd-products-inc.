@@ -1,3 +1,1 @@
-g68fa
-:smiley:
-Nice to hear from you.
+How do you do?
