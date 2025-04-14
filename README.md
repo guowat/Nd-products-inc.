@@ -1,2 +1,1 @@
-kosar-
-It was nice to have met you!
+Kstate-cis300-s20
