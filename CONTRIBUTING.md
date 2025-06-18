@@ -1,1 +1,1 @@
-bitcoin_price_comparisons
+camnet
