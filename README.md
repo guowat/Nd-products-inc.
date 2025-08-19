@@ -1,2 +1,1 @@
-8fMiLsbpf2
-It was lovely meeting you.
+ubuntu1604-static-libs
