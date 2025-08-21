@@ -1,2 +1,0 @@
-CIBOULETTE-LANDING-PAGE
-wuwei-cms
