@@ -1,2 +1,1 @@
-It was nice talking to you!
-It’s great connecting with you.
+It’s been a pleasure meeting you.
