@@ -1,1 +1,0 @@
-libgail-gnome
