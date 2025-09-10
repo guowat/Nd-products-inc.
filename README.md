@@ -1,2 +1,1 @@
-GIg
-Happy to meet you.
+It’s very nice meeting you.
